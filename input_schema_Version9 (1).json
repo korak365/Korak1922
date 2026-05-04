@@ -1,0 +1,88 @@
+{
+    "title": "Input schema of the Influencer Product Placement Tracker Scraper",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "startUrls": {
+            "title": "Start URLs",
+            "type": "array",
+            "description": "Instagram/YouTube influencer profile URLs to track.",
+            "editor": "requestListSources",
+            "prefill": [
+                {
+                    "url": "https://www.instagram.com/explore/tags/sponsored/"
+                },
+                {
+                    "url": "https://www.youtube.com/results?search_query=product+review"
+                }
+            ]
+        },
+        "maxRequestsPerCrawl": {
+            "title": "Max Requests per Crawl",
+            "type": "integer",
+            "description": "Maximum number of posts/videos to analyze.",
+            "default": 300
+        },
+        "influencerHandles": {
+            "title": "Influencer Handles to Track",
+            "type": "array",
+            "description": "Instagram/YouTube handles to monitor for brand placements.",
+            "prefill": ["@cristiano", "@khaby.lame", "@leonidasdasilva"]
+        },
+        "targetBrands": {
+            "title": "Target Brands to Monitor",
+            "type": "array",
+            "description": "Specific brands to track mentions of (leave empty to track all).",
+            "prefill": ["Nike", "Adidas", "Apple", "Samsung", "BMW"]
+        },
+        "hashtags": {
+            "title": "Hashtags to Track",
+            "type": "array",
+            "description": "Hashtags to monitor for brand mentions.",
+            "prefill": ["#sponsored", "#ad", "#partnership", "#brandambassador"]
+        },
+        "platforms": {
+            "title": "Platforms to Scan",
+            "type": "array",
+            "description": "Social media platforms to track.",
+            "prefill": ["Instagram", "YouTube", "TikTok"],
+            "enum": ["Instagram", "YouTube", "TikTok", "Twitter", "LinkedIn"]
+        },
+        "minFollowers": {
+            "title": "Minimum Follower Count",
+            "type": "integer",
+            "description": "Only track influencers with at least this many followers.",
+            "default": 10000
+        },
+        "minEngagementRate": {
+            "title": "Minimum Engagement Rate (%)",
+            "type": "number",
+            "description": "Only track posts with at least this engagement rate.",
+            "default": 1.0
+        },
+        "trackDisclaimers": {
+            "title": "Track Disclosure Compliance",
+            "type": "boolean",
+            "description": "Flag posts missing proper #ad or disclosure.",
+            "default": true
+        },
+        "detectPaidSponsorship": {
+            "title": "Detect Paid Sponsorships",
+            "type": "boolean",
+            "description": "Identify likely paid product placements.",
+            "default": true
+        },
+        "trackSentiment": {
+            "title": "Track Sentiment",
+            "type": "boolean",
+            "description": "Analyze sentiment of product mentions.",
+            "default": true
+        },
+        "competitorTracking": {
+            "title": "Competitor Tracking",
+            "type": "boolean",
+            "description": "Track competitor brand mentions alongside targets.",
+            "default": true
+        }
+    }
+}

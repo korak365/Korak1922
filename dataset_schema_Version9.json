@@ -1,0 +1,205 @@
+{
+    "actorSpecification": 1,
+    "fields": {},
+    "views": {
+        "overview": {
+            "title": "Overview",
+            "transformation": {
+                "fields": ["platform", "totalPostsAnalyzed", "brandMentionsFound", "influencersTracked", "topBrand", "scanDate"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "platform": {
+                        "label": "Platform",
+                        "format": "text"
+                    },
+                    "totalPostsAnalyzed": {
+                        "label": "Total Posts Analyzed",
+                        "format": "number"
+                    },
+                    "brandMentionsFound": {
+                        "label": "Brand Mentions Found",
+                        "format": "number"
+                    },
+                    "influencersTracked": {
+                        "label": "Influencers Tracked",
+                        "format": "number"
+                    },
+                    "topBrand": {
+                        "label": "Top Brand",
+                        "format": "text"
+                    },
+                    "scanDate": {
+                        "label": "Scan Date",
+                        "format": "date"
+                    }
+                }
+            }
+        },
+        "productPlacements": {
+            "title": "Product Placements",
+            "transformation": {
+                "fields": ["influencerHandle", "platform", "postUrl", "brandName", "productCategory", "disclosureTag", "likes", "engagement", "postDate"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "influencerHandle": {
+                        "label": "Influencer",
+                        "format": "text"
+                    },
+                    "platform": {
+                        "label": "Platform",
+                        "format": "text"
+                    },
+                    "postUrl": {
+                        "label": "Post URL",
+                        "format": "link"
+                    },
+                    "brandName": {
+                        "label": "Brand",
+                        "format": "text"
+                    },
+                    "productCategory": {
+                        "label": "Product Category",
+                        "format": "text"
+                    },
+                    "disclosureTag": {
+                        "label": "Disclosure Tag",
+                        "format": "text"
+                    },
+                    "likes": {
+                        "label": "Likes",
+                        "format": "number"
+                    },
+                    "engagement": {
+                        "label": "Engagement Rate %",
+                        "format": "number"
+                    },
+                    "postDate": {
+                        "label": "Post Date",
+                        "format": "date"
+                    }
+                }
+            }
+        },
+        "influencerAnalysis": {
+            "title": "Influencer Analysis",
+            "transformation": {
+                "fields": ["influencerHandle", "platform", "followerCount", "engagementRate", "brandsPartnerWith", "topBrand", "postFrequency"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "influencerHandle": {
+                        "label": "Influencer",
+                        "format": "text"
+                    },
+                    "platform": {
+                        "label": "Platform",
+                        "format": "text"
+                    },
+                    "followerCount": {
+                        "label": "Followers",
+                        "format": "number"
+                    },
+                    "engagementRate": {
+                        "label": "Engagement Rate %",
+                        "format": "number"
+                    },
+                    "brandsPartnerWith": {
+                        "label": "Brands Partnered",
+                        "format": "number"
+                    },
+                    "topBrand": {
+                        "label": "Top Brand",
+                        "format": "text"
+                    },
+                    "postFrequency": {
+                        "label": "Post Frequency",
+                        "format": "text"
+                    }
+                }
+            }
+        },
+        "brandPerformance": {
+            "title": "Brand Performance",
+            "transformation": {
+                "fields": ["brandName", "totalMentions", "totalReach", "avgEngagement", "topInfluencer", "sentimentScore", "contentCategory"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "brandName": {
+                        "label": "Brand",
+                        "format": "text"
+                    },
+                    "totalMentions": {
+                        "label": "Total Mentions",
+                        "format": "number"
+                    },
+                    "totalReach": {
+                        "label": "Total Reach",
+                        "format": "number"
+                    },
+                    "avgEngagement": {
+                        "label": "Avg Engagement %",
+                        "format": "number"
+                    },
+                    "topInfluencer": {
+                        "label": "Top Influencer",
+                        "format": "text"
+                    },
+                    "sentimentScore": {
+                        "label": "Sentiment Score",
+                        "format": "number"
+                    },
+                    "contentCategory": {
+                        "label": "Content Category",
+                        "format": "text"
+                    }
+                }
+            }
+        },
+        "complianceReport": {
+            "title": "Compliance Report",
+            "transformation": {
+                "fields": ["influencerHandle", "postUrl", "brandName", "hasDisclosure", "disclosureType", "complianceStatus", "postDate"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "influencerHandle": {
+                        "label": "Influencer",
+                        "format": "text"
+                    },
+                    "postUrl": {
+                        "label": "Post URL",
+                        "format": "link"
+                    },
+                    "brandName": {
+                        "label": "Brand",
+                        "format": "text"
+                    },
+                    "hasDisclosure": {
+                        "label": "Has Disclosure",
+                        "format": "text"
+                    },
+                    "disclosureType": {
+                        "label": "Disclosure Type",
+                        "format": "text"
+                    },
+                    "complianceStatus": {
+                        "label": "Compliance Status",
+                        "format": "text"
+                    },
+                    "postDate": {
+                        "label": "Post Date",
+                        "format": "date"
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "Output schema of the Influencer Product Placement Tracker Scraper",
+    "properties": {
+        "overview": {
+            "type": "string",
+            "title": "Overview",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+        },
+        "productPlacements": {
+            "type": "string",
+            "title": "Product Placements",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=productPlacements"
+        },
+        "influencerAnalysis": {
+            "type": "string",
+            "title": "Influencer Analysis",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=influencerAnalysis"
+        },
+        "brandPerformance": {
+            "type": "string",
+            "title": "Brand Performance",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=brandPerformance"
+        },
+        "complianceReport": {
+            "type": "string",
+            "title": "Compliance Report",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=complianceReport"
+        }
+    }
+}

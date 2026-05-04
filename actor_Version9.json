@@ -1,0 +1,17 @@
+{
+    "actorSpecification": 1,
+    "name": "influencer-product-placement-tracker-scraper",
+    "title": "Influencer Product Placement Tracker Scraper",
+    "description": "Scrapes Instagram/YouTube to see which brands influencers are tagging.",
+    "version": "0.0",
+    "meta": {
+        "templateId": "ai-generated-actor",
+        "generatedBy": "Claude"
+    },
+    "input": "./input_schema.json",
+    "output": "./output_schema.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    },
+    "dockerfile": "../Dockerfile"
+}
